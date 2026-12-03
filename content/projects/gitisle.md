@@ -3,7 +3,7 @@ title: GitIsle
 created: 2026-10-11
 modified: 2026-12-03
 published: 2026-10-11
-banner: /static/gitisle.webp
+banner: /static/gitisle-island.webp
 description: A free, open-source macOS app that turns the notch into a live view of your GitHub pull requests, and lets you ship them from there.
 tags:
   - tools
