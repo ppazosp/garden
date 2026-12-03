@@ -13,7 +13,7 @@ I'm here for the 0→1: building what didn't exist yesterday, finding edges nobo
 
 ## Side projects
 
-- [[projects/gitisle|GitIsle]]: your pull requests and agent usage, live in the Mac's notch.
+- [[projects/gitisle|GitIsle]]: your pull requests, live in the Mac's notch.
 - [[projects/agrex|Agrex]]: a real-time graph of what your AI agents are doing.
 
 ## Find me
